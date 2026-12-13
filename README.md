@@ -82,11 +82,6 @@ This dashboard can be used for:
 - Creating calculated measures using DAX  
 - Designing intuitive and user-friendly visualizations  
 
----
-
-## 🔗 Project Link
-👉 https://github.com/surya999610/Watch-Performance-Tracker-Dashboard-PowerBI
-
 
 ---
 
